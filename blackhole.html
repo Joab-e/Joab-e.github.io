@@ -1,0 +1,80 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Black Hole Gallery</title>
+
+    <style>
+        body {
+            background-color: #050510;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+            margin: 0;
+        }
+
+        h1 {
+            color: #ff9d42;
+            padding: 25px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        .picture {
+            background: #17172b;
+            padding: 12px;
+            border-radius: 15px;
+        }
+
+        a {
+            color: #ffae58;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>THE BLACK HOLE GALLERY</h1>
+
+<div class="gallery">
+
+    <div class="picture">
+        <img src="blackhole.jpg">
+        <h2>Black Hole</h2>
+    </div>
+
+    <div class="picture">
+        <img src="accretion.jpg">
+        <h2>Accretion Disk</h2>
+    </div>
+
+    <div class="picture">
+        <img src="lensing.jpg">
+        <h2>Gravitational Lensing</h2>
+    </div>
+
+    <div class="picture">
+        <img src="jets.jpg">
+        <h2>Black Hole Jets</h2>
+    </div>
+
+    <div class="picture">
+        <img src="waves.jpg">
+        <h2>Gravitational Waves</h2>
+    </div>
+
+</div>
+
+</body>
+</html>
